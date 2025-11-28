@@ -1,5 +1,5 @@
 
-# Actividad 14 – API REST en Laravel  
+# Tarea 14 – API REST en Laravel  
 Este documento contiene la evidencia completa del desarrollo de la actividad, incluyendo capturas de pantalla del funcionamiento de los endpoints.
 
 ---
